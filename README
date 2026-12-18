@@ -1,0 +1,33 @@
+# Introduction
+In progress
+
+## Programs
+
+### Basecalling
+Dorado
+
+### Remove reads smaller than 1kb
+Filtlong
+
+### Assembly 
+Raven
+Flye
+Hifiasm
+
+#### Assembly-stats
+
+### Remove microbial contig contamination 
+Kraken
+
+### Repeatmasking
+EarlGrey
+
+### Annotation 
+Lifton
+ANNEVO
+Mikado
+
+### Annotation completeness
+Compleasm
+
+
