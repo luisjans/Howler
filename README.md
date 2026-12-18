@@ -26,7 +26,7 @@ Filtlong
 
 #### Assembly-stats
 
-### Remove microbial contig contamination 
+### Remove microbial contig contamination <a href="https://github.com/lhauff/Eulemur_genome_assembly">based on Lindsey Hauff's decontamination of a lemur genome</a>
 1.**Kraken**(v.2.17.2) DB preparation
 `kraken2-build --standard --threads 24 --db $KRAKEN2_DB_DIR`
 
@@ -52,7 +52,7 @@ Filtlong
 
 ### Annotation 
 
-1. **Lifton**(v.v1.0.14) (using the *Callithrix jacchus* T2T assembly)[https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/]
+1. **Lifton**(v.v1.0.14) <a href="https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_049354715.1/">using the *Callithrix jacchus* T2T assembly</a>
 
 `lifton -g /scratch/ljm9884/barbadobaiano/C_jacchus.gff -o /scratch/ljm9884/lifton.gff3 -copies /home/ljm9884/alouattaGuariba.softmasked_filtered.fasta /scratch/ljm9884/barbadobaiano/C_jacchus.fna`
 
